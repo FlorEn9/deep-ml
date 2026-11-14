@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**79** solved · 50 problems · 0 labs · 9 math · 20 intuition
+**81** solved · 50 problems · 0 labs · 9 math · 22 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -94,7 +94,9 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-12-12 | [solution](intuition/how-spread-out-how-spread-out) |
 | [How sure is the average?](https://www.deep-ml.com/intuition/how-sure) | easy | 2026-12-13 | [solution](intuition/how-sure-how-sure-is-the-average) |
 | [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-12-27 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
+| [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-11-14 | [solution](intuition/match-score-match-score) |
 | [Odd one out](https://www.deep-ml.com/intuition/odd-one-out) | easy | 2026-12-14 | [solution](intuition/odd-one-out-odd-one-out) |
+| [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-11-14 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
 | [Shrink toward zero](https://www.deep-ml.com/intuition/shrink-toward-zero) | easy | 2026-12-09 | [solution](intuition/shrink-toward-zero-shrink-toward-zero) |
 | [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-12-11 | [solution](intuition/the-billionaire-the-billionaire) |
 | [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-27 | [solution](intuition/the-shadow-the-shadow) |

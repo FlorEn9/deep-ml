@@ -16,7 +16,7 @@ def batch_iterator(X, y=None, batch_size=64):
                 batch.append([X[i:m],y[i:m]])
             else:batch.append([X[i:i+batch_size],y[i:i+batch_size]])
             
-            l=[]
+            
         
     return batch
 

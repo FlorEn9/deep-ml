@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T10:25:11.966Z",
+  "generated_at": "2026-12-01T10:25:39.704Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -507,9 +507,9 @@
       "url": "https://www.deep-ml.com/problems/45",
       "path": "problems/0045-linear-kernel-function",
       "first_solved_at": "2026-12-01T10:25:06.732Z",
-      "last_pushed_at": "2026-12-01T10:25:06.732Z",
+      "last_pushed_at": "2026-12-01T10:25:35.385Z",
       "language": "python",
-      "lines": 9
+      "lines": 7
     }
   }
 }

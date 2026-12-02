@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T12:25:18.441Z",
+  "generated_at": "2026-12-02T16:52:57.130Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -534,6 +534,19 @@
       "path": "problems/0043-implement-ridge-regression-loss-function",
       "first_solved_at": "2026-12-01T12:25:12.960Z",
       "last_pushed_at": "2026-12-01T12:25:12.960Z",
+      "language": "python",
+      "lines": 15
+    },
+    "problem:46": {
+      "kind": "problem",
+      "id": "46",
+      "title": "Implement Precision Metric",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/46",
+      "path": "problems/0046-implement-precision-metric",
+      "first_solved_at": "2026-12-02T16:52:56.302Z",
+      "last_pushed_at": "2026-12-02T16:52:56.302Z",
       "language": "python",
       "lines": 15
     }

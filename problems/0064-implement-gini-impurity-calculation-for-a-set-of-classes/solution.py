@@ -7,7 +7,7 @@ def gini_impurity(y: torch.Tensor) -> float:
     :param y: 1D Tensor of class labels (integer type)
     :return: Gini Impurity rounded to three decimal places
     """
-    sortat=torch.unique(y,sorted=True,return_counts=Tru)
+    sortat=torch.unique(y,sorted=True)
     v=torch.zeros(max(y)+1)
     for i in y:
         v[i]+=1

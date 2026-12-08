@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:53:49.817Z",
+  "generated_at": "2026-12-08T16:35:52.410Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -625,6 +625,19 @@
       "path": "problems/0066-implement-orthogonal-projection-of-a-vector-onto-a-line",
       "first_solved_at": "2026-12-07T09:53:22.909Z",
       "last_pushed_at": "2026-12-07T09:53:45.094Z",
+      "language": "python",
+      "lines": 14
+    },
+    "problem:37": {
+      "kind": "problem",
+      "id": "37",
+      "title": "Calculate Correlation Matrix",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/37",
+      "path": "problems/0037-calculate-correlation-matrix",
+      "first_solved_at": "2026-12-08T16:35:45.770Z",
+      "last_pushed_at": "2026-12-08T16:35:45.770Z",
       "language": "python",
       "lines": 14
     }

@@ -1,0 +1,14 @@
+import numpy as np
+
+def calculate_correlation_matrix(X, Y=None):
+    # Your code here
+    X=np.array(X)
+    
+    if Y is None:
+        return np.corrcoef(X,rowvar=False)
+    
+    Y=np.array(Y)
+    corr=np.corrcoef(X, Y,rowvar=False)
+    n = X.shape[1]
+    return corr[:n,n:]
+    pass

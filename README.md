@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**60** solved · 46 problems · 0 labs · 5 math · 9 intuition
+**61** solved · 46 problems · 0 labs · 5 math · 10 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -82,6 +82,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-12-11 | [solution](intuition/the-billionaire-the-billionaire) |
 | [Through the cloud](https://www.deep-ml.com/intuition/line-of-best-fit) | easy | 2026-12-09 | [solution](intuition/line-of-best-fit-through-the-cloud) |
 | [Walk downhill](https://www.deep-ml.com/intuition/walk-downhill) | easy | 2026-12-09 | [solution](intuition/walk-downhill-walk-downhill) |
+| [Who did better?](https://www.deep-ml.com/intuition/who-did-better) | easy | 2026-12-11 | [solution](intuition/who-did-better-who-did-better) |
 
 ---
 

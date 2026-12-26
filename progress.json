@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:32:31.085Z",
+  "generated_at": "2026-12-26T13:24:04.264Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -959,6 +959,17 @@
       "last_pushed_at": "2026-12-24T15:07:05.767Z",
       "language": "python",
       "lines": 7
+    },
+    "math:409": {
+      "kind": "math",
+      "id": "409",
+      "title": "Schur Complements and the Partitioned Inverse",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/409",
+      "path": "math/0409-schur-complements-and-the-partitioned-inverse",
+      "first_solved_at": "2026-12-26T13:24:01.454Z",
+      "last_pushed_at": "2026-12-26T13:24:01.454Z"
     }
   }
 }

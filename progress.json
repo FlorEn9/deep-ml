@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:58:35.798Z",
+  "generated_at": "2026-12-29T11:31:18.752Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1048,6 +1048,19 @@
       "last_pushed_at": "2026-12-28T14:58:33.326Z",
       "language": "python",
       "lines": 12
+    },
+    "intuition:reward-now-or-later": {
+      "kind": "intuition",
+      "id": "reward-now-or-later",
+      "title": "A reward now or later",
+      "difficulty": "easy",
+      "category": "Learning from rewards",
+      "url": "https://www.deep-ml.com/intuition/reward-now-or-later",
+      "path": "intuition/reward-now-or-later-a-reward-now-or-later",
+      "first_solved_at": "2026-12-29T11:31:15.239Z",
+      "last_pushed_at": "2026-12-29T11:31:15.239Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
